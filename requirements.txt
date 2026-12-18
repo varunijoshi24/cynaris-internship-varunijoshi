@@ -1,0 +1,17 @@
+numpy
+pandas
+matplotlib
+seaborn
+scikit-learn
+scipy
+jupyter
+notebook
+ipykernel
+openpyxl
+nltk
+spacy
+tensorflow
+black
+pylint
+pytest
+mypy
